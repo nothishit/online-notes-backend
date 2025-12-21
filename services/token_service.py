@@ -3,9 +3,10 @@ from authx import AuthX, AuthXConfig, RequestToken
 from db.models import TokenModel
 from sqlalchemy import select, delete
 from datetime import timedelta, datetime, UTC
+from config import settings
 
 config = AuthXConfig()
-config.JWT_SECRET_KEY = "SECRET_KEY"
+config.JWT_SECRET_KEY = settings.JWT_SECRET_KEY
 config.JWT_REFRESH_COOKIE_NAME = "refresh_token"
 config.JWT_ACCESS_COOKIE_NAME = "access_token"
 config.JWT_TOKEN_LOCATION = ["cookies", "headers"]

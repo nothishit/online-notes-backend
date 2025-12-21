@@ -10,6 +10,8 @@ class Settings(BaseSettings):
     HOST_URL: str
     CLIENT_URL: str
 
+    JWT_SECRET_KEY: str
+
     @property
     def DATABASE_URL_asyncpg(self):
         return f"postgresql+asyncpg://{self.DB_USER}:{self.DB_PASS}@{self.DB_HOST}:{self.DB_PORT}/{self.DB_NAME}"
