@@ -24,7 +24,7 @@ app = FastAPI(lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://nothishit.github.io", "https://quickly-benevolent-moose.cloudpub.ru"],
+    allow_origins=["http://localhost", "https://nothishit.github.io", "https://quickly-benevolent-moose.cloudpub.ru"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
